@@ -76,7 +76,7 @@ adb shell am start -n ar.asistencia.reloj/.presentation.MainActivity --es host <
 **Resultado:**
 - **Detecta personas:** al pasar frente a la cámara generó el evento con su captura. ✅
 - **Inferencia:** 10 ms sin carga; **80–90 ms** con la cámara activa (aviso de Frigate "Cpu1 es lento").
-- **CPU total:** ~3 % en reposo; ~50 % con la vista en vivo abierta (la conversión de video para el navegador es lo que más consume).
+- **CPU total:** ~50 % con la cámara activa y la vista en vivo abierta; ~3 % con la cámara apagada. **Falta medir** con la cámara activa y sin vista en vivo (el caso de uso real).
 - El H.265 se decodifica por software: la Bangho no tiene decodificación H.265 por hardware.
 
 **Conclusión:**
