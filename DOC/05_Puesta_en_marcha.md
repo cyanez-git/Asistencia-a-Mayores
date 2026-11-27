@@ -71,5 +71,5 @@ adb shell am start -n ar.asistencia.reloj/.presentation.MainActivity --es host <
 
 1. Pasar la mini PC al mismo router que las cámaras y la alarma (hoy están en redes distintas).
 2. Reservar la IP de Home Assistant en el router.
-3. Integrar las cámaras Seisa e Imou.
+3. Integrar las cámaras validadas: la Xiongmai (a identificar) y la Imou.
 4. Cuando lleguen: placa de relés (ESPHome), coordinador Zigbee y sensores.

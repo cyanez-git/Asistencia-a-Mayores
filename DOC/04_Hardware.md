@@ -79,7 +79,7 @@ ambientes)               OBLIGATORIOS  sirenas       + TV      (opcional)
 - ⚠ Su parlante es chico: para música (VOZ-13) puede hacer falta un parlante aparte.
 - La latencia de la conversación (VOZ-05) depende sobre todo del software y del servicio de IA.
 
-**Cámara, etapa 1: Seisa IP 1080p (disponible).** Firmware Xiongmai (chip XM530), probada en la red de la casa: responde por **RTSP** (puerto 554) y **ONVIF 2.41** (puerto 8899). Sirve para integrar la cámara al sistema (vista en vivo, imagen en los avisos). ⚠ Este tipo de firmware suele conectarse a servidores externos (puerto 34567 abierto, nube XMEye): bloquearle la salida a internet en el router. ⚠ Cambiar la clave de fábrica.
+**Cámara, etapa 1: cámara con firmware Xiongmai (disponible, marca/modelo a identificar).** Chip XM530, encontrada en la red 192.168.1.x. (Corrección 2026-11-27: antes se registró por error como "Seisa"; la Seisa del usuario usa la plataforma Hopeway y no se validó.) Probada en la red de la casa: responde por **RTSP** (puerto 554) y **ONVIF 2.41** (puerto 8899). Sirve para integrar la cámara al sistema (vista en vivo, imagen en los avisos). ⚠ Este tipo de firmware suele conectarse a servidores externos (puerto 34567 abierto, nube XMEye): bloquearle la salida a internet en el router. ⚠ Cambiar la clave de fábrica.
 
 **Cámara, etapa 1: Imou IPC-K6C (disponible).** Marca hogareña de Dahua, interior, WiFi. Verificado: da video local por **RTSP** (puerto 554, ruta `/cam/realmonitor?channel=1&subtype=0`, usuario `admin`, clave = Safety Code de la etiqueta) sin pasar por la nube de Imou; responde a descubrimiento **ONVIF**.
 
