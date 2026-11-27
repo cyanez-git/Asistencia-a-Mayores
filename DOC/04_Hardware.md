@@ -83,6 +83,8 @@ ambientes)               OBLIGATORIOS  sirenas       + TV      (opcional)
 
 **Cámara, etapa 1: Imou IPC-K6C (disponible).** Marca hogareña de Dahua, interior, WiFi. Verificado: da video local por **RTSP** (puerto 554, ruta `/cam/realmonitor?channel=1&subtype=0`, usuario `admin`, clave = Safety Code de la etiqueta) sin pasar por la nube de Imou; responde a descubrimiento **ONVIF**.
 
+**Cámara, etapa 1: cámara exterior con firmware "TAS-Tech" (disponible, marca/modelo a identificar).** Verificado (2026-11-27): da video local por **RTSP** (puerto 554, 1920×1080, H.264) sin pasar por la nube. ⚠ **Entrega el video sin pedir usuario ni clave:** ponerle contraseña y verificar que el módem no tenga puertos redirigidos hacia ella. No responde a ONVIF.
+
 **Cámaras, etapa 2: Reolink domo PoE.** RTSP local simple, buena visión nocturna, funciona bien con Frigate.
 - ⚠ Detección de persona en el piso, de día y de noche.
 - ⚠ Reconocimiento facial en la entrada.
