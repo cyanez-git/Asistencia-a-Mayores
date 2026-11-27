@@ -67,7 +67,53 @@ adb shell am start -n ar.asistencia.reloj/.presentation.MainActivity --es host <
 - Botón SOS desde el reloj.
 - Inicio automático tras reiniciar el reloj (requiere una forma permitida por Android 16).
 
-## 3. Seguridad de las cámaras ⚠ (pendiente)
+## 3. Procesamiento de imagen en la Bangho ✅ (2026-11-27)
+
+**Pregunta:** ¿puede el equipo central de la etapa 1 analizar las imágenes de las cámaras?
+
+**Prueba:** Frigate 0.18.3 (app de Home Assistant, repositorio `blakeblackshear/frigate-hass-addons`; **no** la variante "Old CPU", que falla al compilar). Cámara exterior YCC365 Plus por RTSP: transmisión secundaria `/0/av1` (640×360, H.265, ~12 cuadros/s) para detección a 5 cuadros/s; principal `/` (1920×1080, H.265) disponible para ver y grabar. Detector por CPU (sin aceleración), solo "persona", sin grabación.
+
+**Resultado:**
+- **Detecta personas:** al pasar frente a la cámara generó el evento con su captura. ✅
+- **Inferencia:** 10 ms sin carga; **80–90 ms** con la cámara activa (aviso de Frigate "Cpu1 es lento").
+- **CPU total:** ~3 % en reposo; ~50 % con la vista en vivo abierta (la conversión de video para el navegador es lo que más consume).
+- El H.265 se decodifica por software: la Bangho no tiene decodificación H.265 por hardware.
+
+**Conclusión:**
+- **Sirve para la etapa 1:** una cámara, detección de personas, para desarrollar e integrar.
+- **No alcanza para la solución completa** (varias cámaras, persona en el piso, reconocimiento facial): confirma la necesidad de la PC con GPU NVIDIA de la etapa 2.
+- Para la etapa 2, preferir cámaras con **H.264** o un equipo con decodificación H.265 por hardware.
+
+**Configuración usada** (editor de configuración de Frigate):
+
+```yaml
+mqtt:
+  enabled: false
+go2rtc:
+  streams:
+    exterior: rtsp://<IP cámara>:554/
+    exterior_sub: rtsp://<IP cámara>:554/0/av1
+detectors:
+  cpu1:
+    type: cpu
+    num_threads: 2
+cameras:
+  exterior:
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:8554/exterior_sub
+          input_args: preset-rtsp-restream
+          roles: [detect]
+    detect: { width: 640, height: 360, fps: 5 }
+    objects:
+      track: [person]
+record:
+  enabled: false
+```
+
+**Mejora pendiente:** máquina virtual con procesador real (`virt-xml haos --edit --cpu host-passthrough`) y 4 núcleos; repetir la medición.
+
+## 4. Seguridad de las cámaras ⚠ (pendiente)
 
 Detectado el 2026-11-27:
 - **Cámara exterior (YCC365 Plus, firmware "TAS-Tech"):** entrega el video por RTSP **sin pedir usuario ni clave**. Es un comportamiento conocido de esta plataforma, y en muchos modelos no hay opción para ponerle clave.
@@ -79,7 +125,7 @@ Detectado el 2026-11-27:
 3. Cambiar la clave de fábrica de la cámara Xiongmai.
 4. **Para la instalación definitiva (requisito de producto):** cámaras en una **red separada** a la que solo acceda el equipo central, y sin salida a internet salvo que la familia lo decida. Ninguna cámara debe quedar accesible sin clave desde la red de la casa ni desde internet.
 
-## 4. Pendientes generales
+## 5. Pendientes generales
 
 1. Pasar la mini PC al mismo router que las cámaras y la alarma (hoy están en redes distintas).
 2. Reservar la IP de Home Assistant en el router.
