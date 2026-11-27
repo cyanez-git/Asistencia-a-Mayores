@@ -67,7 +67,19 @@ adb shell am start -n ar.asistencia.reloj/.presentation.MainActivity --es host <
 - Botón SOS desde el reloj.
 - Inicio automático tras reiniciar el reloj (requiere una forma permitida por Android 16).
 
-## 3. Pendientes generales
+## 3. Seguridad de las cámaras ⚠ (pendiente)
+
+Detectado el 2026-11-27:
+- **Cámara exterior (YCC365 Plus, firmware "TAS-Tech"):** entrega el video por RTSP **sin pedir usuario ni clave**. Es un comportamiento conocido de esta plataforma, y en muchos modelos no hay opción para ponerle clave.
+- **Cámara Xiongmai:** firmware que suele conectarse a la nube XMEye (puerto 34567 abierto); clave de fábrica probablemente débil.
+
+**Acciones:**
+1. Revisar en la app YCC365 Plus si hay opción de contraseña del dispositivo / ONVIF / seguridad; si existe, activarla y verificar que el RTSP la pida.
+2. Verificar en los módems que **no haya puertos redirigidos** hacia ninguna cámara.
+3. Cambiar la clave de fábrica de la cámara Xiongmai.
+4. **Para la instalación definitiva (requisito de producto):** cámaras en una **red separada** a la que solo acceda el equipo central, y sin salida a internet salvo que la familia lo decida. Ninguna cámara debe quedar accesible sin clave desde la red de la casa ni desde internet.
+
+## 4. Pendientes generales
 
 1. Pasar la mini PC al mismo router que las cámaras y la alarma (hoy están en redes distintas).
 2. Reservar la IP de Home Assistant en el router.
