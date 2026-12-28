@@ -76,7 +76,7 @@ Los requisitos dicen **qué** tiene que lograr el sistema, no con qué hardware 
 |---|---|---|---|
 | AVI-01 | Clasificar todo aviso en cuatro niveles: Resumen, Atención, Urgente, Emergencia. | C | Todos |
 | AVI-02 | Canales con la familia: **app móvil** como canal principal (ver 1.5), **WhatsApp** para resumen y avisos con enlace a la app (llega también a quien no instala la app), **llamada telefónica** para emergencias. | E | Todos |
-| AVI-03 | **Emergencia:** llamar por teléfono a la cadena de contactos en orden hasta que **una persona confirme** que la tomó (en la llamada o en la app). Si nadie confirma, seguir escalando. La llamada sale del canal celular de la casa, independiente de internet y de las notificaciones de la app. | C | A1–A6, B3 |
+| AVI-03 | **Emergencia:** llamar por teléfono a la cadena de contactos en orden hasta que **una persona confirme** que la tomó (en la llamada o en la app). Si nadie confirma, seguir escalando. Con internet, la llamada sale desde nuestro servidor. Sin internet, la casa avisa por la red celular (datos y SMS directo a la familia) y el servidor hace las llamadas. Nunca depende solo de las notificaciones de la app. La versión Low-cost no lleva módem: ver [07_Costos_y_precio.md](07_Costos_y_precio.md). | C | A1–A6, B3 |
 | AVI-04 | **Urgente:** mensaje inmediato + llamada si no se lee en un tiempo configurable. | E | B1, B2, D2, D3 |
 | AVI-05 | El mensaje de emergencia se arma con una **plantilla fija** con los datos (qué, dónde, cuándo, últimas señales), sin depender de un modelo de IA para redactarlo. | C | A1–A6 |
 | AVI-06 | Resumen diario configurable: cómo estuvo, de qué habló, cómo se la notó, visitas, cumplimiento de recordatorios. | E | C1, D1 |
@@ -126,6 +126,8 @@ Los requisitos dicen **qué** tiene que lograr el sistema, no con qué hardware 
 ## 2. Requisitos no funcionales
 
 ### 2.1 Confiabilidad del camino de emergencia (CONF)
+
+**Alcance por versión:** Estándar y Premium cumplen CONF-02 y CONF-03 según su autonomía. **Low-cost no los cumple**, por decisión de producto (2026-12-28): no lleva UPS ni módem. Para todas, el servidor avisa a la familia si la casa deja de responder.
 
 | ID | Requisito | Crit. |
 |---|---|---|

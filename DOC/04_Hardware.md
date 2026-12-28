@@ -48,11 +48,13 @@ ambientes)               OBLIGATORIOS  sirenas       + TV      (opcional)
 
 ## 3. Equipo elegido por función
 
+El producto tiene tres versiones (Low-cost, Estándar y Premium). Qué equipo lleva cada una está en [07_Costos_y_precio.md](07_Costos_y_precio.md) y en [Costos_HW_y_Nube.xlsx](Costos_HW_y_Nube.xlsx).
+
 | Función | Equipo | Si no pasa la prueba |
 |---|---|---|
 | **Hub local** | Mini PC x86 con GPU NVIDIA dedicada (clase RTX 4060/5060, 8–16 GB VRAM) | NVIDIA Jetson Orin |
 | **Energía** | Estación de energía LiFePO4 con función UPS (~1 kWh) | UPS online con baterías externas |
-| **Canal celular** | Router 4G con failover (Teltonika RUT241) + módem LTE con voz (SIMCom SIM7600) | VoIP sobre la red celular |
+| **Canal celular** (Estándar y Premium) | Módem 4G USB para datos y SMS (Huawei E3372) | Router 4G con failover (Teltonika RUT241) |
 | **Oídos y voz** | Home Assistant Voice Preview Edition | FutureProofHomes Satellite1 |
 | **Cámaras** | Reolink domo PoE de interior | Hikvision domo PoE |
 | **Radar baño/dormitorio** | Aqara FP2 | Seeed MR60FDA2 (radar de caídas con ESPHome) |
