@@ -17,20 +17,26 @@ Investigación hecha con fuentes públicas (prensa, sitios de empresas, INDEC). 
 
 ### Directos (Argentina y España)
 
-| | **Ellie Care** (Argentina) | **Ato** (Argentina / EE. UU.) | **Welyto** (España) |
-|---|---|---|---|
-| Qué es | Reloj Samsung + central de atención 24 h | Parlante conversacional sin pantalla | Dispositivo conversacional sin pantalla |
-| Compañía por voz | No figura | **Sí** | **Sí** |
-| Caídas | **Sí, con el reloj puesto** | No figura | No figura |
-| Salud | Signos vitales, ánimo | Segunda versión anunciada: cambios en la voz y pulso | Avisa "comportamiento anómalo", sin detallar cómo |
-| Cámaras, sensores de ambiente, estafas | No figura | No figura | No figura |
-| Funciona fuera de casa | Sí (reloj con conexión propia) | No figura | No figura |
-| Usuarios | ~4.000 activos, 7 países | 2.500 equipos enviados | Primera tanda de 500 |
-| Inversión | USD 1 M (2022) + USD 2,3 M (2025) | USD 1,3 M | No figura |
-| Precio | $70.000/mes con reloj incluido (~USD 42) + $120.000 de alta, según su web. Prensa (mayo): $60.000 | USD 179 + USD 29/mes; plan gratis limitado | 30 €/mes |
-| Canales | Familias y empresas (OSDE, Prosegur, Global Care) | Venta directa | Venta directa |
+| | **Ellie Care** (Argentina) | **Ato** (Argentina / EE. UU.) | **Welyto** (España) | **PalCare Smart** (Argentina y región) |
+|---|---|---|---|---|
+| Qué es | Reloj Samsung + central de atención 24 h | Parlante conversacional sin pantalla | Dispositivo conversacional sin pantalla | Reloj 4G provisto + central de atención 24 h |
+| Compañía por voz | No figura | **Sí** | **Sí** | No; llamados de acompañamiento hechos por personas |
+| Caídas | **Sí, con el reloj puesto** | No figura | No figura | **Sí, con el reloj puesto** |
+| Salud | Signos vitales, ánimo | Segunda versión anunciada: cambios en la voz y pulso | Avisa "comportamiento anómalo", sin detallar cómo | Signos vitales; planes aparte para presión, diabetes, corazón y EPOC |
+| Cámaras, sensores de ambiente, estafas | No figura | No figura | No figura | No. Se promociona "sin celular ni cámaras" |
+| Funciona fuera de casa | Sí (reloj con conexión propia) | No figura | No figura | Sí (4G y ubicación) |
+| Usuarios | ~4.000 activos, 7 países | 2.500 equipos enviados | Primera tanda de 500 | No figura |
+| Inversión | USD 1 M (2022) + USD 2,3 M (2025) | USD 1,3 M | No figura | No figura |
+| Precio | $70.000/mes con reloj incluido (~USD 42) + $120.000 de alta, según su web. Prensa (mayo): $60.000 | USD 179 + USD 29/mes; plan gratis limitado | 30 €/mes | **$49.990/mes** con reloj incluido (~USD 30) |
+| Canales | Familias y empresas (OSDE, Prosegur, Global Care) | Venta directa | Venta directa | Familias e instituciones de salud |
 
 **Ellie Care es el competidor más cercano y no lo teníamos relevado.** Usa el mismo tipo de reloj que nosotros. Declara que sus usuarios lo llevan puesto casi 19 horas por día.
+
+**PalCare Smart** ofrece casi lo mismo que Ellie Care y más barato. Ante una emergencia llama a la persona, avisa a la familia, contacta a la cobertura médica y, si hace falta, al 911. Tiene oficinas en Argentina, Ecuador, Colombia, Uruguay y España, y le vende su plataforma a instituciones de salud.
+
+**Dos conclusiones de comparar ambos:**
+- **Reloj + central 24 h ya es un servicio estándar**, con precio de referencia de $50.000 a $70.000 por mes. No es donde podemos diferenciarnos.
+- **Los relojes con conexión celular propia se venden en Argentina.** Contradice lo registrado en [Aprendizajes_proyecto_anterior.md](Aprendizajes_proyecto_anterior.md) ("LTE descartado: no funciona en Argentina"). Hay que revisarlo si en algún momento se busca cubrir fuera de casa.
 
 ### Globales
 
@@ -82,7 +88,8 @@ No hay datos para dar un porcentaje serio. Esta es una **evaluación propia**, p
 2. **Alcance.** La v1 completa es mucho para pocas manos. Es el mayor riesgo de llegar tarde.
 3. **Confianza.** Cámaras y micrófonos en la casa: la persona mayor puede rechazarlos.
 4. **Responsabilidad.** Una caída no detectada tiene consecuencias. Hay que definir qué se promete.
-5. **Dentro de casa solamente.** Ellie Care también cubre afuera.
+5. **Dentro de casa solamente.** Ellie Care y PalCare también cubren afuera.
+6. **Las cámaras son un argumento en contra:** PalCare vende justamente que no las usa.
 
 ## 6. Recomendaciones
 
@@ -107,6 +114,7 @@ No hay datos para dar un porcentaje serio. Esta es una **evaluación propia**, p
 ## Fuentes
 
 - Ellie Care: [iProfesional](https://www.iprofesional.com/negocios/454353-renuncio-a-una-multinacional-creo-app-que-usan-4000-personas-y-factura-miles-de-dolares) · [sitio oficial](https://elliecare.com/personas/mayores/)
+- PalCare: [plan Smart](https://palcaretelehealth.com/planes/c8287a47-894f-5d0c-ad83-6d874aae09d7) · [preguntas frecuentes](https://palcaretelehealth.com/preguntas-frecuentes) · [instituciones](https://palcaretelehealth.com/instituciones)
 - Ato: [Punto Biz](https://puntobiz.com.ar/lo-nuevo/presentan-la-nueva-version-de-ato-la-ia-argentina-para-adultos-mayores-20269711120) · [Diario de Cuyo](https://www.diariodecuyo.com.ar/tecnologia/que-es-ato-la-innovadora-ia-argentina-adultos-mayores-que-conquisto-mario-pergolini-n6582073)
 - Welyto: [El Generacional](https://elgeneracionalpost.com/ciencia/2026/1019/287255/welyto-la-voz-que-acompana-a-los-mayores-es-una-via-para-democratizar-el-cuidado.html)
 - ElliQ: [NYSOFA, informe 2026](https://aging.ny.gov/system/files/documents/2026/02/nysofa-elliq-project-update-2026.pdf) · [Robotics Progress](https://roboticsprogress.com/robots/elliq)
