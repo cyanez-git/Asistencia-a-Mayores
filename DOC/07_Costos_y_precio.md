@@ -15,7 +15,7 @@ Precio calculado **solo desde nuestros costos**, suponiendo que todo funciona. L
 | Radares de caídas | Baño y dormitorio | + living | + living y cocina |
 | Reloj | Económico, sin temperatura | Completo | Completo |
 | Cámaras | 1 WiFi | 2 WiFi | 3 con cable |
-| Botones SOS | No (voz y reloj) | 2 | 3 |
+| Botones SOS | 1, en el baño | 2 | 3 |
 | Escucha continua (ánimo, habla, estafas) | No | Sí | Sí |
 | Sensores del hogar | No | 3 | 5 |
 | Alarma con sirenas, TV | No | No | Sí |
@@ -30,17 +30,17 @@ Precio calculado **solo desde nuestros costos**, suponiendo que todo funciona. L
 
 | | Low-cost | Estándar | Premium |
 |---|---|---|---|
-| Equipos | $1.491.000 | $2.937.000 | $4.321.000 |
+| Equipos | $1.587.000 | $2.937.000 | $4.321.000 |
 | Instalación (estimada) | $180.000 | $350.000 | $650.000 |
-| **Nuestro costo por casa** | **$1.671.000** | **$3.287.000** | **$4.971.000** |
+| **Nuestro costo por casa** | **$1.767.000** | **$3.287.000** | **$4.971.000** |
 | Costo por mes, sin IVA | USD 34 | USD 54 | USD 65 |
 
 | Modalidad | Low-cost | Estándar | Premium |
 |---|---|---|---|
-| **Compra + abono** | $2.460.000 + $101.000/mes | $4.840.000 + $157.000/mes | $7.290.000 + $178.000/mes |
-| **Mixta** (alta + abono, el equipo es nuestro) | $1.110.000 + $129.000/mes | $2.180.000 + $204.000/mes | $3.280.000 + $253.000/mes |
-| **Comodato** ($150.000 de alta) | $189.000/mes | $333.000/mes | $452.000/mes |
-| Lo que ponemos por casa: mixta / comodato | USD 424 / 865 | USD 740 / 1.672 | USD 1.075 / 2.513 |
+| **Compra + abono** | $2.600.000 + $101.000/mes | $4.840.000 + $157.000/mes | $7.290.000 + $178.000/mes |
+| **Mixta** (alta + abono, el equipo es nuestro) | $1.170.000 + $130.000/mes | $2.180.000 + $204.000/mes | $3.280.000 + $253.000/mes |
+| **Comodato** ($150.000 de alta) | $195.000/mes | $333.000/mes | $452.000/mes |
+| Lo que ponemos por casa: mixta / comodato | USD 445 / 913 | USD 740 / 1.672 | USD 1.075 / 2.513 |
 
 No hay modalidad sin abono: la voz en la nube tiene costo todos los meses.
 
